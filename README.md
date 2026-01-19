@@ -1,0 +1,2 @@
+# Firefox_urlkopi
+URLをコピーします。
